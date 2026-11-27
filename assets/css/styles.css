@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+body{
+    padding-top: 70px;
+    font-size: 1.6rem;
+    background-color: black;
+    color: aliceblue;
+    font-family: "Eagle Lake", serif;
+}
+
+.eagle-lake-regular {
+  font-family: "Eagle Lake", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jacquard-24-regular {
+  font-family: "Jacquard 24", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+h1, h2, h2, h3, h4, h5, h6{
+    color: white;
+    font-family: "Jacquard 24", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1{
+    font-size: 6rem;
+}
+h2{
+    font-size: 5rem;
+}
+h3{
+    font-size: 4rem;
+}
+h4{
+    font-size: 3rem;
+}
+h5{
+    font-size: 2.5rem;
+}
+h6{
+    font-size: 2rem;
+}
+
+.main-bg{
+    min-height: 100vh;
+    background-image: 
+    linear-gradient(rgba(98, 0, 15, 8.9), rgba(1, 0, 0, 0.9)), url("https://i.pinimg.com/736x/cf/80/da/cf80da6d918926316587a8b9204c2f1f.jpg");
+    background-size: cover, cover;
+    background-position: center center, center center;
+    background-repeat: no-repeat, no-repeat;
+    background-blend-mode: multiply;
+}
+
+.other-bg{
+    min-height: 100vh;
+    background-image: 
+    linear-gradient(rgba(18, 0, 5, 1), rgba(1, 0, 0, 0.8)), url("https://i.pinimg.com/736x/cf/80/da/cf80da6d918926316587a8b9204c2f1f.jpg");
+    background-size: cover;
+    background-position: center center;
+}
+
+.main-content{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.intro{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: left;
+    height: 100vh;
+}
+
+.intro-text, intro-img{
+    text-indent: 20px;
+    padding: 30px;
+    align-items: stretch;
+    display:flex;
+    flex-flow: column wrap;
+}
+
+.intro-text h1{
+    font-size: 8rem;
+    margin-bottom: 6rem; 
+}
+
+.intro-img{
+    max-width: 100%;
+    height: auto;
+    padding-top: 20px;
+}
+
+.section{
+    max-height: 100vh;
+}
+
+.menu{
+    background: rgba(46, 1, 11, 0.692);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.menu-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+}
+
+.menu ul li a{
+    display: block;
+    padding: 2rem;
+    color: rgb(116, 116, 116);
+    text-decoration: none;
+    border: 0.2rem solid rgb(131, 126, 126);
+}
+
+.menu h1{
+    font-size: 3.3rem;
+    color: rgb(139, 139, 139);
+}
+
+.menu h1 a{
+    color: inherit;
+    text-decoration: none;
+}
